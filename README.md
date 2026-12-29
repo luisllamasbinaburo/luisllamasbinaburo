@@ -1,69 +1,60 @@
-<a href="https://www.luisllamas.es/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisllamasbinaburo/luisllamasbinaburo/main/assets/header-dark.svg">
-  <img width="100%" src="assets/header-light.svg" alt="Luis Llamas · Software / Hardware / AI">
-</picture></a>
+<p align="center" width="300">
+  <img align="center" width="100" src="assets/lll-icon.png" />
+  <h3 align="center">!Hola! Soy <a href="https://www.luisllamas.es" target="_blank">Luis Llamas</a> 👋 </h3>  
+</p>
 
-**English** · [Español](README.es.md)　 ·　 [luisllamas.es](https://www.luisllamas.es/) · [YouTube](https://www.youtube.com/c/luisllamases) · [LinkedIn](https://www.linkedin.com/in/luisllamasbinaburo/) · [X](https://x.com/luisllamas)
+[![Profile views](https://komarev.com/ghpvc/?username=luisllamasbinaburo&style=flat-square)](https://github.com/luisllamasbinaburo)
+[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://linkedin.com/in/luisllamasbinaburo)
+[![Website Badge](https://img.shields.io/badge/Website-3b5998?style=flat-square&logo=google-chrome&logoColor=white)](https://www.luisllamas.es)
+[![Twitter Badge](https://img.shields.io/badge/-Twitter-00acee?style=flat-square&logo=Twitter&logoColor=white)](https://twitter.com/luisllamas)
+[![YouTube Badge](https://img.shields.io/badge/-YouTube-E60101?style=flat-square&logo=YouTube&logoColor=white)](https://www.youtube.com/c/luisllamases)
+[![Twitch Badge](https://img.shields.io/badge/-Twitch-5C3C96?style=flat-square&logo=Twitch&logoColor=white)](https://www.twitch.tv/luisllamas_es)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://www.luisllamas.es/discord)
 
-I'm an industrial engineer and software developer in Spain. I build tools that let you try a circuit in a browser, inspect a signal on a PC or render a 3D scene on a microcontroller.
 
-Try the [Arduino simulator](https://www.luisllamas.es/en/arduino-simulator/) in your browser or follow my [tutorials and courses](https://www.luisllamas.es/en/).
 
-## Creative coding on ESP32
+</br>
 
-<table>
-<tr>
-<td align="center" width="33%"><a href="https://github.com/luisllamasbinaburo/ESP32-PixelCity"><img width="260" alt="Pixel City · ESP32" src="https://raw.githubusercontent.com/luisllamasbinaburo/ESP32-PixelCity/main/docs/images/demo.gif"><br><b>Pixel City</b></a></td>
-<td align="center" width="33%"><a href="https://github.com/luisllamasbinaburo/ESP32-Aurora"><img width="260" alt="Aurora · ESP32" src="https://raw.githubusercontent.com/luisllamasbinaburo/ESP32-Aurora/main/docs/images/demo.gif"><br><b>Aurora</b></a></td>
-<td align="center" width="33%"><a href="https://github.com/luisllamasbinaburo/ESP32-Jellyfish"><img width="260" alt="Jellyfish · ESP32" src="https://raw.githubusercontent.com/luisllamasbinaburo/ESP32-Jellyfish/main/docs/images/demo.gif"><br><b>Jellyfish</b></a></td>
-</tr>
-<tr>
-<td align="center" width="33%"><a href="https://github.com/luisllamasbinaburo/ESP32-Oscilloscope"><img width="260" alt="Oscilloscope · ESP32" src="https://raw.githubusercontent.com/luisllamasbinaburo/ESP32-Oscilloscope/main/docs/images/demo.gif"><br><b>Oscilloscope</b></a></td>
-<td align="center" width="33%"><a href="https://github.com/luisllamasbinaburo/ESP32-Aquarium"><img width="260" alt="Aquarium · ESP32" src="https://raw.githubusercontent.com/luisllamasbinaburo/ESP32-Aquarium/main/docs/images/demo.gif"><br><b>Aquarium</b></a></td>
-<td align="center" width="33%"><a href="https://github.com/luisllamasbinaburo/ESP32-ZenGarden"><img width="260" alt="Zen Garden · ESP32" src="https://raw.githubusercontent.com/luisllamasbinaburo/ESP32-ZenGarden/main/docs/images/demo.gif"><br><b>Zen Garden</b></a></td>
-</tr>
-</table>
+**Acerca de mí**
 
-Simulator previews. Open a scene for its source code and hardware instructions.
+- 👨 De nacimiento y residencia en España
+- 👨‍💻 Soy Ingeniero industrial, y trabajo como desarrollador e IT Proyect manager, IoT e Industria 4.0
+- 🎓 También soy divulgador y creador de contenido sobre desarrollo, microcontroladores y electrónica
+- ⭐ Mis lenguajes de programación favoritos son C#, C++, JS
+- ❤️ Mi web www.luisllamas.es tiene tutoriales sobre Arduino, electrónica, programación, impresión 3D, diseño de PCBs. 
 
-**[ESP32 →](https://github.com/luisllamasbinaburo/awesome-esp32-projects)**　 ·　 [Arduino](https://github.com/luisllamasbinaburo/arduino-libraries)　 ·　 [Maker](https://github.com/luisllamasbinaburo/maker-projects)　 ·　 [Developer tools](https://github.com/luisllamasbinaburo/developer-tools)
+</br>
+</br>
 
-## Featured projects
+**Mis estadísticas de GitHub**
 
-| Project | What you can do |
-| --- | --- |
-| [Arduino Simulator MCP](https://github.com/luisllamasbinaburo/arduino-simulator-mcp) | Ask an AI assistant to wire a circuit, run a sketch and check the result. |
-| [Render3D](https://github.com/luisllamasbinaburo/ESP32-Render3D) | Render triangles with depth testing, lighting and shadows on an ESP32. |
-| [Pixel City](https://github.com/luisllamasbinaburo/ESP32-PixelCity) | Explore an isometric city with traffic and a day–night cycle. |
-| [LiveSerial](https://github.com/luisllamasbinaburo/Arduino-LiveSerial) | Plot serial data in real time and export timestamped readings. |
-| [ReactiveArduino](https://github.com/luisllamasbinaburo/Arduino-ReactiveArduino) | Connect sensors and actions with the observer pattern in C++. |
-| [ESP8266 Examples](https://github.com/luisllamasbinaburo/ESP8266-Examples) | Follow the ESP8266 tutorials with working sketches. |
+<p>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=luisllamasbinaburo&show_icons=true&hide_border=true&&count_private=true&include_all_commits=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisllamasbinaburo&show_icons=true&hide_border=true&layout=compact&langs_count=8&hide=javascript"/>
+</p>
 
-## What I work with
+</br>
 
-- **Embedded systems** · C++, Arduino, ESP32, Raspberry Pi
-- **Software** · C#, .NET, TypeScript, JavaScript, Vue, React
-- **Industrial engineering** · IoT, PCB, automation
-- **AI tools** · MCP, agents and simulators
+**Mis tecnologías**
 
-## Latest projects
+[![C#](https://img.shields.io/badge/c%23-FA7343?style=flat-square&logo=c-sharp&logoColor=white)]()
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white)
+[![JS](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=white)]()
+![TypeScript](https://img.shields.io/badge/TS-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white)
+![Vue.js](https://img.shields.io/badge/vuejs-%234FC08D.svg?style=flat-square&logo=vuedotjs&logoColor=white)
 
-<!-- recent -->
-[programming-with-ai-course](https://github.com/luisllamasbinaburo/programming-with-ai-course) · [arduino-simulator-mcp](https://github.com/luisllamasbinaburo/arduino-simulator-mcp) · [mcu-avr-toolchain](https://github.com/luisllamasbinaburo/mcu-avr-toolchain)
-<!-- /recent -->
+![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=flat-square&logo=microsoft%20sql%20server&logoColor=white)
+![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat-square&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=flat-square&logo=redis&logoColor=white)
+[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=white)]()
 
-### [Articles in Spanish](https://www.luisllamas.es/articulos/)
+![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat-square&logo=microsoftazure)
+[![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)]()
+[![Google_Cloud](https://img.shields.io/badge/Google_Cloud-FF9900?style=flat-square&logo=googlecloud&logoColor=white)]()
 
-<!-- articles -->
-- [Qué es WSL y cómo instalarlo en Windows](https://www.luisllamas.es/que-es-wsl-y-por-que-usarlo/)
-- [Selectores lógicos en CSS :not, :is, :where y :has](https://www.luisllamas.es/css-not-is-where-has/)
-- [Cumplimos 14 años](https://www.luisllamas.es/aniversario-14/)
-<!-- /articles -->
 
-### [YouTube](https://www.youtube.com/c/luisllamases)
-
-<!-- videos -->
-- [Robot simulation lab](https://www.youtube.com/watch?v=VSg-FPjSFvc)
-- [ESP32 Black Hole &#124; M5stack](https://www.youtube.com/watch?v=tKD9qKMdkH0)
-- [🚀 Rendering a Star Destroyer in 3D on an ESP32](https://www.youtube.com/watch?v=t6N7SfsjBTs)
-<!-- /videos -->
+![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
