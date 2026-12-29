@@ -1,60 +1,90 @@
-<p align="center" width="300">
-  <img align="center" width="100" src="assets/lll-icon.png" />
-  <h3 align="center">!Hola! Soy <a href="https://www.luisllamas.es" target="_blank">Luis Llamas</a> 👋 </h3>  
+<a href="https://www.luisllamas.es/"><img src="assets/header.webp" width="100%" alt="Hola, soy Luis Llamas. Ingeniero industrial e informático"></a>
+
+<p align="center">
+  <a href="https://www.luisllamas.es/"><img src="assets/social/web.svg" height="26" alt="Web" title="Web"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.youtube.com/c/luisllamases"><img src="assets/social/youtube.svg" height="26" alt="YouTube" title="YouTube"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/luisllamasbinaburo/"><img src="assets/social/linkedin.svg" height="26" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/luisllamas"><img src="assets/social/x.svg" height="26" alt="X" title="X"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://bsky.app/profile/luisllamas.bsky.social"><img src="assets/social/bluesky.svg" height="26" alt="Bluesky" title="Bluesky"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.luisllamas.es/discord/"><img src="assets/social/discord.svg" height="26" alt="Discord" title="Discord"></a>
 </p>
 
-[![Profile views](https://komarev.com/ghpvc/?username=luisllamasbinaburo&style=flat-square)](https://github.com/luisllamasbinaburo)
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://linkedin.com/in/luisllamasbinaburo)
-[![Website Badge](https://img.shields.io/badge/Website-3b5998?style=flat-square&logo=google-chrome&logoColor=white)](https://www.luisllamas.es)
-[![Twitter Badge](https://img.shields.io/badge/-Twitter-00acee?style=flat-square&logo=Twitter&logoColor=white)](https://twitter.com/luisllamas)
-[![YouTube Badge](https://img.shields.io/badge/-YouTube-E60101?style=flat-square&logo=YouTube&logoColor=white)](https://www.youtube.com/c/luisllamases)
-[![Twitch Badge](https://img.shields.io/badge/-Twitch-5C3C96?style=flat-square&logo=Twitch&logoColor=white)](https://www.twitch.tv/luisllamas_es)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://www.luisllamas.es/discord)
+## Quién soy
 
-
-
-</br>
-
-**Acerca de mí**
-
-- 👨 De nacimiento y residencia en España
-- 👨‍💻 Soy Ingeniero industrial, y trabajo como desarrollador e IT Proyect manager, IoT e Industria 4.0
-- 🎓 También soy divulgador y creador de contenido sobre desarrollo, microcontroladores y electrónica
-- ⭐ Mis lenguajes de programación favoritos son C#, C++, JS
-- ❤️ Mi web www.luisllamas.es tiene tutoriales sobre Arduino, electrónica, programación, impresión 3D, diseño de PCBs. 
-
-</br>
-</br>
-
-**Mis estadísticas de GitHub**
+- 🏭 Ingeniero industrial e informático. Y la verdad, soy mejor industrial que informático 😄
+- 👨‍💻 Trabajo como desarrollador e IT project manager, en proyectos de IoT e Industria 4.0
+- 🎓 Profesor y divulgador
+- ⭐ Me gusta programar. Mis lenguajes favoritos son C#, C++ y JavaScript
+- 🧮 También me gustan la inteligencia artificial, el álgebra y la estadística
+- 🤖 Mucha gente me conoce por Arduino y ESP32. Les estoy muy agradecido, pero me gustan muchas más cosas
+- ❤️ En mi web, [luisllamas.es](https://www.luisllamas.es/), comparto cursos, tutoriales y simuladores sobre todo esto
 
 <p>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=luisllamasbinaburo&show_icons=true&hide_border=true&&count_private=true&include_all_commits=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisllamasbinaburo&show_icons=true&hide_border=true&layout=compact&langs_count=8&hide=javascript"/>
+<img src="assets/stats/github.svg" alt="Mis estadísticas de GitHub">
+<img src="assets/stats/lenguajes.svg" alt="Lenguajes de mis repositorios">
 </p>
 
-</br>
+## De qué me gusta hablar
 
-**Mis tecnologías**
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><img src="assets/areas/linea-fabricacion.webp" height="90" alt=""><br><b>Ingeniería industrial</b><br><a href="https://www.luisllamas.es/calculadora-flexion-vigas/">Flexión de vigas</a> · <a href="https://www.luisllamas.es/simulador-control-pid/">Control PID</a> · <a href="https://www.luisllamas.es/simulador-energia-reactiva/">Energía reactiva</a> · <a href="https://www.luisllamas.es/simulador-fotovoltaica/">Fotovoltaica</a></td>
+<td width="50%" align="center" valign="top"><img src="assets/areas/csharp.webp" height="90" alt=""><br><b>Programación</b><br><a href="https://www.luisllamas.es/curso-csharp/">C#</a> · <a href="https://www.luisllamas.es/curso-cpp/">C++</a> · <a href="https://www.luisllamas.es/curso-python/">Python</a> · <a href="https://www.luisllamas.es/visualizador-algoritmos-ordenacion/">Algoritmos de ordenación</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="assets/areas/ia.webp" height="90" alt=""><br><b>IA y matemáticas</b><br><a href="https://www.luisllamas.es/curso-inteligencia-artificial/">Inteligencia artificial</a> · <a href="https://www.luisllamas.es/curso-programacion-con-ia/">Programación con IA</a> · <a href="https://www.luisllamas.es/formulas-algebra-lineal/">Álgebra</a> · <a href="https://www.luisllamas.es/formulas-estadistica/">Estadística</a></td>
+<td width="50%" align="center" valign="top"><img src="assets/areas/arduino.webp" height="90" alt=""><br><b>Electrónica</b><br><a href="https://www.luisllamas.es/curso-electronica/">Electrónica</a> · <a href="https://www.luisllamas.es/curso-arduino-iniciacion/">Arduino</a> · <a href="https://www.luisllamas.es/curso-esp8266-esp32/">ESP32</a> · <a href="https://www.luisllamas.es/simulador-arduino/">Simulador de Arduino</a></td>
+</tr>
+</table>
 
-[![C#](https://img.shields.io/badge/c%23-FA7343?style=flat-square&logo=c-sharp&logoColor=white)]()
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white)
-[![JS](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=white)]()
-![TypeScript](https://img.shields.io/badge/TS-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white)
-![Vue.js](https://img.shields.io/badge/vuejs-%234FC08D.svg?style=flat-square&logo=vuedotjs&logoColor=white)
+Hay bastante más en los [cursos](https://www.luisllamas.es/cursos/), los [simuladores y calculadoras](https://www.luisllamas.es/playgrounds/) y los [artículos](https://www.luisllamas.es/articulos/).
 
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=flat-square&logo=microsoft%20sql%20server&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat-square&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=flat-square&logo=redis&logoColor=white)
-[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=white)]()
+## Algunos proyectos
 
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat-square&logo=microsoftazure)
-[![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)]()
-[![Google_Cloud](https://img.shields.io/badge/Google_Cloud-FF9900?style=flat-square&logo=googlecloud&logoColor=white)]()
+| Proyecto | Qué hace |
+| :-- | :-- |
+| [**DeepSeek-NET**](https://github.com/luisllamasbinaburo/DeepSeek-NET) `C#` | Cliente de la API de DeepSeek para .NET |
+| [**Arduino-LiveSerial**](https://github.com/luisllamasbinaburo/Arduino-LiveSerial) `C#` | Gráficas y estadísticas en tiempo real de lo que llega por puerto serie |
+| [**iDotMatrixNET**](https://github.com/luisllamasbinaburo/iDotMatrixNET) `C#` | Control por Bluetooth de pantallas de píxeles de 16x16 y 32x32 |
+| [**programming-with-ai-course**](https://github.com/luisllamasbinaburo/programming-with-ai-course) `Python` | Prácticas del curso de Programación con IA |
+| [**Arduino-Interpolation**](https://github.com/luisllamasbinaburo/Arduino-Interpolation) `C++` | Interpolación de datos en Arduino |
+| [**Arduino-ReactiveArduino**](https://github.com/luisllamasbinaburo/Arduino-ReactiveArduino) `C++` | Programación reactiva (observable y observador) en Arduino |
+| [**ESP32_Faces**](https://github.com/luisllamasbinaburo/ESP32_Faces) `C++` | Caras animadas para robots |
 
+Y para divertirme, [animaciones, juegos y simulaciones](https://github.com/luisllamasbinaburo?tab=repositories&q=ESP32) que caben en un ESP32.
 
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://github.com/luisllamasbinaburo/ESP32-NewtonsCradle"><img src="assets/demos/newtonscradle.webp" alt="Péndulo de Newton"><br>Péndulo de Newton</a></td>
+<td width="33%" align="center"><a href="https://github.com/luisllamasbinaburo/ESP32-SolarFlare"><img src="assets/demos/solarflare.webp" alt="Llamarada solar"><br>Llamarada solar</a></td>
+<td width="33%" align="center"><a href="https://github.com/luisllamasbinaburo/ESP32-Oscilloscope"><img src="assets/demos/oscilloscope.webp" alt="Osciloscopio"><br>Osciloscopio</a></td>
+</tr>
+</table>
+
+## Con qué trabajo
+
+<p>
+  <img src="assets/tech/csharp.svg" height="36" alt="C#" title="C#">&nbsp;&nbsp;
+  <img src="assets/tech/cpp.svg" height="36" alt="C++" title="C++">&nbsp;&nbsp;
+  <img src="assets/tech/js.svg" height="36" alt="JavaScript" title="JavaScript">&nbsp;&nbsp;
+  <img src="assets/tech/ts.svg" height="36" alt="TypeScript" title="TypeScript">&nbsp;&nbsp;
+  <img src="assets/tech/python.svg" height="36" alt="Python" title="Python">&nbsp;&nbsp;
+  <img src="assets/tech/html5.svg" height="36" alt="HTML5" title="HTML5">&nbsp;&nbsp;
+  <img src="assets/tech/css3.svg" height="36" alt="CSS3" title="CSS3">&nbsp;&nbsp;
+  <img src="assets/tech/vue.svg" height="36" alt="Vue" title="Vue">&nbsp;&nbsp;
+  <img src="assets/tech/react.svg" height="36" alt="React" title="React">&nbsp;&nbsp;
+</p>
+
+<p>
+  <img src="assets/tech/arduino.svg" height="36" alt="Arduino" title="Arduino">&nbsp;&nbsp;
+  <img src="assets/tech/espressif.svg" height="36" alt="ESP32" title="ESP32">&nbsp;&nbsp;
+  <img src="assets/tech/rpi.svg" height="36" alt="Raspberry Pi" title="Raspberry Pi">&nbsp;&nbsp;
+  <img src="assets/tech/pcb.svg" height="36" alt="PCB" title="PCB">&nbsp;&nbsp;
+  <img src="assets/tech/3dprinter.svg" height="36" alt="Impresión 3D" title="Impresión 3D">&nbsp;&nbsp;
+  <img src="assets/tech/azuresqldatabase.svg" height="36" alt="SQL Server" title="SQL Server">&nbsp;&nbsp;
+  <img src="assets/tech/sqlite.svg" height="36" alt="SQLite" title="SQLite">&nbsp;&nbsp;
+  <img src="assets/tech/mongodb.svg" height="36" alt="MongoDB" title="MongoDB">&nbsp;&nbsp;
+  <img src="assets/tech/docker.svg" height="36" alt="Docker" title="Docker">&nbsp;&nbsp;
+  <img src="assets/tech/linux.svg" height="36" alt="Linux" title="Linux">&nbsp;&nbsp;
+  <img src="assets/tech/azure.svg" height="36" alt="Azure" title="Azure">&nbsp;&nbsp;
+</p>
