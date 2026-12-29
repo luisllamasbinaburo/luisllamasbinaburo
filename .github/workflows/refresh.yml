@@ -1,0 +1,26 @@
+name: Refresh public index
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 6 * * *'
+permissions:
+  contents: write
+concurrency: refresh-public-index
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - run: python3 update.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Save updated pages
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README*.md
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh public projects and resources'
+            git push
+          fi
