@@ -1,5 +1,5 @@
 <a href="https://www.luisllamas.es/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisllamasbinaburo/luisllamasbinaburo/main/assets/header-dark.svg">
   <img width="100%" src="assets/header-light.svg" alt="Luis Llamas · Software / Hardware / AI">
 </picture></a>
 
