@@ -13,8 +13,8 @@
 
 - 🏭 Ingeniero industrial e informático.
 - 👨‍💻 Trabajo como desarrollador e IT project manager, en proyectos de IoT e Industria 4.0
-- 🎓 Profesor y divulgador
-- ⭐ Me gusta programar. Mis lenguajes favoritos son C#, C++ y JavaScript
+- 🎓 Profesor y creador de contenido sobre desarrollo, microcontroladores y electrónica
+- ⭐ Mis lenguajes favoritos son C#, C++ y JavaScript
 - 🧮 También me gustan la inteligencia artificial, el álgebra y la estadística
 - 🤖 Mucha gente me conoce por Arduino y ESP32.
 - ❤️ En mi web, [luisllamas.es](https://www.luisllamas.es/), comparto cursos, tutoriales y simuladores sobre todo esto
